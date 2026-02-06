@@ -78,6 +78,21 @@ npx expo run:android
 
 ---
 
+## 🧪 Testes Automatizados
+
+O projeto conta com testes unitários e de integração configurados com **Jest** e **Testing Library**.
+
+### Rodando os testes
+```bash
+npm test
+```
+
+### O que está sendo testado?
+*   **CryptoService**: Garante que a descriptografia AES-256-GCM está funcionando corretamente com os vetores de teste.
+*   **useData Hook**: Verifica o fluxo completo do hook, desde a chamada à API (mockada), descriptografia dos dados e retornos de sucesso/erro.
+
+---
+
 ## 📱 Demonstração do App
 
 > Veja o app em funcionamento, demonstrando a descriptografia em tempo real e a persistência offline.
