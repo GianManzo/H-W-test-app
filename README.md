@@ -97,4 +97,8 @@ npm test
 
 > Veja o app em funcionamento, demonstrando a descriptografia em tempo real e a persistência offline.
 
-*(Adicione seu vídeo aqui)*
+
+
+https://github.com/user-attachments/assets/11069927-3c34-4c9f-a2f3-c3936b905bab
+
+
